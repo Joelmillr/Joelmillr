@@ -1,6 +1,6 @@
 ## Hi, I’m Joel
 
-I’m a machine learning engineer working in Swift and Python.
+At ITPS Canada, I build software to study pilot workload using heart signals, eye tracking and flight data.
 
 ### [Look Ma No Hands](https://github.com/j0elmiller/lmnh)
 
